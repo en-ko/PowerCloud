@@ -417,7 +417,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 1,
+        "maxValue": 2,
         "defaultValue": 1,
         "valueMask": [
           {
@@ -427,6 +427,10 @@
           {
             "value": 1,
             "mask": "Phase-Phase"
+          },
+          {
+            "value": 2,
+            "mask": "R-S-PE"
           }
         ],
         "dataOperation": {
@@ -434,7 +438,7 @@
           "operationValue": ""
         },
         "readOnly": false,
-        "comment": "This parameter selects the connection type of the mains.",
+        "comment": "This parameter selects the connection type of the mains. 0: Single phase R-N. 1: Three phase. 2: Single phase R-S-PE.",
         "relation": []
       },
       {
@@ -1099,7 +1103,7 @@
         "view": "",
         "minValue": 1,
         "maxValue": 50,
-        "defaultValue": 50,
+        "defaultValue": 20,
         "valueMask": [],
         "dataOperation": {
           "operation": "",
@@ -1165,7 +1169,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 1,
+        "maxValue": 2,
         "defaultValue": 1,
         "valueMask": [
           {
@@ -1175,6 +1179,10 @@
           {
             "value": 1,
             "mask": "Phase-Phase"
+          },
+          {
+            "value": 2,
+            "mask": "U-V-PE"
           }
         ],
         "dataOperation": {
@@ -1182,7 +1190,7 @@
           "operationValue": ""
         },
         "readOnly": false,
-        "comment": "Generator connection type selection.",
+        "comment": "Generator connection type selection. 0: Single phase U-N. 1: Three phase. 2: Single phase U-V-PE.",
         "relation": []
       },
       {
@@ -1229,7 +1237,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 1,
+        "maxValue": 2,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -1239,6 +1247,10 @@
           {
             "value": 1,
             "mask": "MSU"
+          },
+          {
+            "value": 2,
+            "mask": "Dual AMF-L"
           }
         ],
         "dataOperation": {
@@ -1246,7 +1258,7 @@
           "operationValue": ""
         },
         "readOnly": false,
-        "comment": "Used for AMF-L and MSU-L selections.",
+        "comment": "Used for AMF-L and MSU-L selections. Value 2 selects Dual AMF-L common bus operation.",
         "relation": []
       },
       {
@@ -5134,7 +5146,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -5640,6 +5652,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -6018,7 +6034,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 6,
         "valueMask": [
           {
@@ -6524,6 +6540,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -6902,7 +6922,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 1,
         "valueMask": [
           {
@@ -7408,6 +7428,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -7786,7 +7810,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 2,
         "valueMask": [
           {
@@ -8292,6 +8316,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -8670,7 +8698,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 9,
         "valueMask": [
           {
@@ -9176,6 +9204,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -9554,7 +9586,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 10,
         "valueMask": [
           {
@@ -10060,6 +10092,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -10438,7 +10474,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -10944,6 +10980,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -11322,7 +11362,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 71,
         "valueMask": [
           {
@@ -11828,6 +11868,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -11962,7 +12006,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -12044,6 +12088,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -12258,7 +12306,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -12340,6 +12388,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -12554,7 +12606,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 29,
         "valueMask": [
           {
@@ -12636,6 +12688,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -12850,7 +12906,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 29,
         "valueMask": [
           {
@@ -12932,6 +12988,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -13146,7 +13206,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 29,
         "valueMask": [
           {
@@ -13228,6 +13288,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -13442,7 +13506,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 29,
         "valueMask": [
           {
@@ -13524,6 +13588,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -13738,7 +13806,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 1,
         "valueMask": [
           {
@@ -13820,6 +13888,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -17891,7 +17963,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -17973,6 +18045,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -18107,7 +18183,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -18189,6 +18265,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -18323,7 +18403,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -18405,6 +18485,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -18539,7 +18623,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -18621,6 +18705,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -18755,7 +18843,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -18837,6 +18925,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -18971,7 +19063,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -19053,6 +19145,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -19187,7 +19283,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -19269,6 +19365,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -19403,7 +19503,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -19485,6 +19585,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -19619,7 +19723,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -20125,6 +20229,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -20179,7 +20287,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -20685,6 +20793,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -20739,7 +20851,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -21245,6 +21357,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -21299,7 +21415,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -21805,6 +21921,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -21859,7 +21979,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -22365,6 +22485,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -22419,7 +22543,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -22925,6 +23049,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -22979,7 +23107,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -23485,6 +23613,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -23539,7 +23671,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 127,
+        "maxValue": 128,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -24045,6 +24177,10 @@
           {
             "value": 127,
             "mask": "Preheater"
+          },
+          {
+            "value": 128,
+            "mask": "Measurement Selector"
           }
         ],
         "dataOperation": {
@@ -25324,7 +25460,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -25406,6 +25542,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -25540,7 +25680,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -25622,6 +25762,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -25756,7 +25900,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -25838,6 +25982,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -25972,7 +26120,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -26054,6 +26202,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -26188,7 +26340,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -26270,6 +26422,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -26404,7 +26560,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -26486,6 +26642,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -26620,7 +26780,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -26702,6 +26862,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -26836,7 +27000,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -26918,6 +27082,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -27052,7 +27220,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -27134,6 +27302,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -27268,7 +27440,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -27350,6 +27522,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -27484,7 +27660,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -27566,6 +27742,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -27700,7 +27880,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 35,
+        "maxValue": 36,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -27782,6 +27962,10 @@
           {
             "value": 35,
             "mask": "Manual Fuel Pump Limit"
+          },
+          {
+            "value": 36,
+            "mask": "Peer GCB Closed"
           }
         ],
         "dataOperation": {
@@ -28023,6 +28207,29 @@
         },
         "readOnly": false,
         "comment": "In the cold start sequence the time the preheater output stays on after the engine starts.",
+        "relation": []
+      },
+      {
+        "id": 665,
+        "version": 1046,
+        "name": "Dual Rotation Time",
+        "group": "Generator",
+        "unit": "hours",
+        "modbusAddress": 236,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 500,
+        "defaultValue": 0,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "When the GCB of the loaded generator has been closed continuously for this time the load is handed over to the peer by synchronous transfer. The unit is set by Dual Rotation Time Unit. 0 disables rotation.",
         "relation": []
       },
       {
@@ -31942,6 +32149,29 @@
         "group": "Monitoring",
         "unit": "",
         "modbusAddress": 3254,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": -32768,
+        "maxValue": 32767,
+        "defaultValue": 0,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": true,
+        "comment": "",
+        "relation": []
+      },
+      {
+        "id": 3255,
+        "version": 1046,
+        "name": "Alarm Register 55",
+        "group": "Monitoring",
+        "unit": "",
+        "modbusAddress": 3255,
         "dataLength": 1,
         "coef": 0,
         "signed": true,
