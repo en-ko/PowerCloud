@@ -1000,6 +1000,246 @@
     "text_2": "Engine Run Signal"
   },
   {
+    "id": 1026,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG9 Aktif",
+    "text_2": "Ext. Board DI9 Active"
+  },
+  {
+    "id": 1027,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG10 Aktif",
+    "text_2": "Ext. Board DI10 Active"
+  },
+  {
+    "id": 1028,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG11 Aktif",
+    "text_2": "Ext. Board DI11 Active"
+  },
+  {
+    "id": 1029,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG12 Aktif",
+    "text_2": "Ext. Board DI12 Active"
+  },
+  {
+    "id": 1030,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG13 Aktif",
+    "text_2": "Ext. Board DI13 Active"
+  },
+  {
+    "id": 1031,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG14 Aktif",
+    "text_2": "Ext. Board DI14 Active"
+  },
+  {
+    "id": 1032,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG15 Aktif",
+    "text_2": "Ext. Board DI15 Active"
+  },
+  {
+    "id": 1033,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG16 Aktif",
+    "text_2": "Ext. Board DI16 Active"
+  },
+  {
+    "id": 1034,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG17 Aktif",
+    "text_2": "Ext. Board DI17 Active"
+  },
+  {
+    "id": 1035,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG18 Aktif",
+    "text_2": "Ext. Board DI18 Active"
+  },
+  {
+    "id": 1036,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG19 Aktif",
+    "text_2": "Ext. Board DI19 Active"
+  },
+  {
+    "id": 1037,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG20 Aktif",
+    "text_2": "Ext. Board DI20 Active"
+  },
+  {
+    "id": 1038,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG9 Kull. Tanımlı",
+    "text_2": "Ext. Board DI9 User Conf."
+  },
+  {
+    "id": 1039,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG10 Kull. Tanımlı",
+    "text_2": "Ext. Board DI10 User Conf."
+  },
+  {
+    "id": 1040,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG11 Kull. Tanımlı",
+    "text_2": "Ext. Board DI11 User Conf."
+  },
+  {
+    "id": 1041,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG12 Kull. Tanımlı",
+    "text_2": "Ext. Board DI12 User Conf."
+  },
+  {
+    "id": 1042,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG13 Kull. Tanımlı",
+    "text_2": "Ext. Board DI13 User Conf."
+  },
+  {
+    "id": 1043,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG14 Kull. Tanımlı",
+    "text_2": "Ext. Board DI14 User Conf."
+  },
+  {
+    "id": 1044,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG15 Kull. Tanımlı",
+    "text_2": "Ext. Board DI15 User Conf."
+  },
+  {
+    "id": 1045,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG16 Kull. Tanımlı",
+    "text_2": "Ext. Board DI16 User Conf."
+  },
+  {
+    "id": 1046,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG17 Kull. Tanımlı",
+    "text_2": "Ext. Board DI17 User Conf."
+  },
+  {
+    "id": 1047,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG18 Kull. Tanımlı",
+    "text_2": "Ext. Board DI18 User Conf."
+  },
+  {
+    "id": 1048,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG19 Kull. Tanımlı",
+    "text_2": "Ext. Board DI19 User Conf."
+  },
+  {
+    "id": 1049,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG20 Kull. Tanımlı",
+    "text_2": "Ext. Board DI20 User Conf."
+  },
+  {
+    "id": 1068,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "CANIO AI1 Sıc. Anahtarı",
+    "text_2": "CANIO AI1 Temp Switch"
+  },
+  {
+    "id": 1069,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "CANIO AI2 Sıc. Anahtarı",
+    "text_2": "CANIO AI2 Temp Switch"
+  },
+  {
+    "id": 1070,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "CANIO AI3 Sıc. Anahtarı",
+    "text_2": "CANIO AI3 Temp Switch"
+  },
+  {
+    "id": 1071,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "CANIO AI4 Sıc. Anahtarı",
+    "text_2": "CANIO AI4 Temp Switch"
+  },
+  {
+    "id": 1076,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ön Isıtıcı",
+    "text_2": "Preheater"
+  },
+  {
+    "id": 1077,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ölçüm Seçici",
+    "text_2": "Measurement Selector"
+  },
+  {
     "id": 96,
     "pixel": 100,
     "font": "Arial Rounded MT Bold",
@@ -1430,6 +1670,22 @@
     "fontSize": "20",
     "text_1": "Rejenerasyon Anahtarı",
     "text_2": "Regen Switch"
+  },
+  {
+    "id": 1067,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Man. Yakıt Pompası Limit",
+    "text_2": "Manual Fuel Pump Limit"
+  },
+  {
+    "id": 1078,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı GCB Kapalı",
+    "text_2": "Peer GCB Closed"
   },
   {
     "id": 137,
@@ -2198,6 +2454,118 @@
     "fontSize": "20",
     "text_1": "ECU HEST Lambası",
     "text_2": "ECU HEST Lamp"
+  },
+  {
+    "id": 1014,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG9 Kull. Tanımlı",
+    "text_2": "Ext. Board DI9 User Conf."
+  },
+  {
+    "id": 1015,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG10 Kull. Tanımlı",
+    "text_2": "Ext. Board DI10 User Conf."
+  },
+  {
+    "id": 1016,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG11 Kull. Tanımlı",
+    "text_2": "Ext. Board DI11 User Conf."
+  },
+  {
+    "id": 1017,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG12 Kull. Tanımlı",
+    "text_2": "Ext. Board DI12 User Conf."
+  },
+  {
+    "id": 1018,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG13 Kull. Tanımlı",
+    "text_2": "Ext. Board DI13 User Conf."
+  },
+  {
+    "id": 1019,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG14 Kull. Tanımlı",
+    "text_2": "Ext. Board DI14 User Conf."
+  },
+  {
+    "id": 1020,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG15 Kull. Tanımlı",
+    "text_2": "Ext. Board DI15 User Conf."
+  },
+  {
+    "id": 1021,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG16 Kull. Tanımlı",
+    "text_2": "Ext. Board DI16 User Conf."
+  },
+  {
+    "id": 1022,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG17 Kull. Tanımlı",
+    "text_2": "Ext. Board DI17 User Conf."
+  },
+  {
+    "id": 1023,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG18 Kull. Tanımlı",
+    "text_2": "Ext. Board DI18 User Conf."
+  },
+  {
+    "id": 1024,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG19 Kull. Tanımlı",
+    "text_2": "Ext. Board DI19 User Conf."
+  },
+  {
+    "id": 1025,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. DG20 Kull. Tanımlı",
+    "text_2": "Ext. Board DI20 User Conf."
+  },
+  {
+    "id": 1080,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı GCB Uyumsuz",
+    "text_2": "Peer GCB Mismatch"
+  },
+  {
+    "id": 1081,
+    "pixel": 255,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bara Ölçüm Hatası",
+    "text_2": "Bus Measurement Fault"
   },
   {
     "id": 201,
@@ -3768,6 +4136,22 @@
     "text_2": "Gen. Eq. Aging Mode Sel."
   },
   {
+    "id": 1079,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Dönüşümlü Çalışma Sür.",
+    "text_2": "Dual Rotation Time"
+  },
+  {
+    "id": 1207,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Dönüşüm Süresi Birimi",
+    "text_2": "Dual Rotation Time Unit"
+  },
+  {
     "id": 374,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
@@ -4328,6 +4712,22 @@
     "text_2": "CEU Control Mode"
   },
   {
+    "id": 1072,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ön Isıtma Sıc. Kaynağı",
+    "text_2": "Preheat Temp. Source"
+  },
+  {
+    "id": 1073,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ön Isıtma Sıc. Eşiği",
+    "text_2": "Preheat Temp. Limit"
+  },
+  {
     "id": 429,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
@@ -4790,6 +5190,22 @@
     "fontSize": "20",
     "text_1": "Yakıt Pomp. Maks. Çlş. Sür.",
     "text_2": "Fuel Pump Max. Wrk. Time"
+  },
+  {
+    "id": 1074,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ön Isıtma Gecikmesi",
+    "text_2": "Preheat Delay"
+  },
+  {
+    "id": 1075,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ön Isıtıcı Süresi",
+    "text_2": "Preheater Time"
   },
   {
     "id": 484,
@@ -6836,64 +7252,64 @@
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve1",
-    "text_2": "Ext. Board Reserved1"
+    "text_1": "CANIO AI1 Sıc. Alt Sev.",
+    "text_2": "CANIO AI1 Temp Low Limit"
   },
   {
     "id": 731,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve2",
-    "text_2": "Ext. Board Reserved2"
+    "text_1": "CANIO AI1 Sıc. Üst Sev.",
+    "text_2": "CANIO AI1 Temp High Limit"
   },
   {
     "id": 732,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve3",
-    "text_2": "Ext. Board Reserved3"
+    "text_1": "CANIO AI2 Sıc. Alt Sev.",
+    "text_2": "CANIO AI2 Temp Low Limit"
   },
   {
     "id": 733,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve4",
-    "text_2": "Ext. Board Reserved4"
+    "text_1": "CANIO AI2 Sıc. Üst Sev.",
+    "text_2": "CANIO AI2 Temp High Limit"
   },
   {
     "id": 734,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve5",
-    "text_2": "Ext. Board Reserved5"
+    "text_1": "CANIO AI3 Sıc. Alt Sev.",
+    "text_2": "CANIO AI3 Temp Low Limit"
   },
   {
     "id": 735,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve6",
-    "text_2": "Ext. Board Reserved6"
+    "text_1": "CANIO AI3 Sıc. Üst Sev.",
+    "text_2": "CANIO AI3 Temp High Limit"
   },
   {
     "id": 736,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve7",
-    "text_2": "Ext. Board Reserved7"
+    "text_1": "CANIO AI4 Sıc. Alt Sev.",
+    "text_2": "CANIO AI4 Temp Low Limit"
   },
   {
     "id": 737,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve8",
-    "text_2": "Ext. Board Reserved8"
+    "text_1": "CANIO AI4 Sıc. Üst Sev.",
+    "text_2": "CANIO AI4 Temp High Limit"
   },
   {
     "id": 738,
@@ -7108,120 +7524,120 @@
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve10",
-    "text_2": "Ext. Board Reserved10"
+    "text_1": "Gnş. Kartı DG6 Kaynağı",
+    "text_2": "Ext. Board DI6 Source"
   },
   {
     "id": 765,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve11",
-    "text_2": "Ext. Board Reserved11"
+    "text_1": "Gnş. Kartı DG6 Polaritesi",
+    "text_2": "Ext. Board DI6 Polarity"
   },
   {
     "id": 766,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve12",
-    "text_2": "Ext. Board Reserved12"
+    "text_1": "Gnş. Kartı DG6 Aksiyonu",
+    "text_2": "Ext. Board DI6 Action"
   },
   {
     "id": 767,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve13",
-    "text_2": "Ext. Board Reserved13"
+    "text_1": "Gnş. Kartı DG6 Kont. Zam.",
+    "text_2": "Ext. Board DI6 Arming"
   },
   {
     "id": 768,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve14",
-    "text_2": "Ext. Board Reserved14"
+    "text_1": "Gnş. Kartı DG6 Akt. Gec.",
+    "text_2": "Ext. Board DI6 Act. Delay"
   },
   {
     "id": 769,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve15",
-    "text_2": "Ext. Board Reserved15"
+    "text_1": "Gnş. Kartı DG7 Kaynağı",
+    "text_2": "Ext. Board DI7 Source"
   },
   {
     "id": 770,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve16",
-    "text_2": "Ext. Board Reserved16"
+    "text_1": "Gnş. Kartı DG7 Polaritesi",
+    "text_2": "Ext. Board DI7 Polarity"
   },
   {
     "id": 771,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve17",
-    "text_2": "Ext. Board Reserved17"
+    "text_1": "Gnş. Kartı DG7 Aksiyonu",
+    "text_2": "Ext. Board DI7 Action"
   },
   {
     "id": 772,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve18",
-    "text_2": "Ext. Board Reserved18"
+    "text_1": "Gnş. Kartı DG7 Kont. Zam.",
+    "text_2": "Ext. Board DI7 Arming"
   },
   {
     "id": 773,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve19",
-    "text_2": "Ext. Board Reserved19"
+    "text_1": "Gnş. Kartı DG7 Akt. Gec.",
+    "text_2": "Ext. Board DI7 Act. Delay"
   },
   {
     "id": 774,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve20",
-    "text_2": "Ext. Board Reserved20"
+    "text_1": "Gnş. Kartı DG8 Kaynağı",
+    "text_2": "Ext. Board DI8 Source"
   },
   {
     "id": 775,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve21",
-    "text_2": "Ext. Board Reserved21"
+    "text_1": "Gnş. Kartı DG8 Polaritesi",
+    "text_2": "Ext. Board DI8 Polarity"
   },
   {
     "id": 776,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve22",
-    "text_2": "Ext. Board Reserved22"
+    "text_1": "Gnş. Kartı DG8 Aksiyonu",
+    "text_2": "Ext. Board DI8 Action"
   },
   {
     "id": 777,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve23",
-    "text_2": "Ext. Board Reserved23"
+    "text_1": "Gnş. Kartı DG8 Kont. Zam.",
+    "text_2": "Ext. Board DI8 Arming"
   },
   {
     "id": 778,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
     "fontSize": "20",
-    "text_1": "Gnş. Kartı Rezerve24",
-    "text_2": "Ext. Board Reserved24"
+    "text_1": "Gnş. Kartı DG8 Akt. Gec.",
+    "text_2": "Ext. Board DI8 Act. Delay"
   },
   {
     "id": 779,
@@ -7414,6 +7830,486 @@
     "fontSize": "20",
     "text_1": "Gnş. Kartı Ç8 Akt. Gec.",
     "text_2": "Ext. Board O8 Act. Delay"
+  },
+  {
+    "id": 954,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG9 Kaynağı",
+    "text_2": "Ext. Board DI9 Source"
+  },
+  {
+    "id": 955,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG9 Polaritesi",
+    "text_2": "Ext. Board DI9 Polarity"
+  },
+  {
+    "id": 956,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG9 Aksiyonu",
+    "text_2": "Ext. Board DI9 Action"
+  },
+  {
+    "id": 957,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG9 Kont. Zam.",
+    "text_2": "Ext. Board DI9 Arming"
+  },
+  {
+    "id": 958,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG9 Akt. Gec.",
+    "text_2": "Ext. Board DI9 Act. Delay"
+  },
+  {
+    "id": 959,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG10 Kaynağı",
+    "text_2": "Ext. Board DI10 Source"
+  },
+  {
+    "id": 960,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG10 Polaritesi",
+    "text_2": "Ext. Board DI10 Polarity"
+  },
+  {
+    "id": 961,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG10 Aksiyonu",
+    "text_2": "Ext. Board DI10 Action"
+  },
+  {
+    "id": 962,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG10 Kont. Zam.",
+    "text_2": "Ext. Board DI10 Arming"
+  },
+  {
+    "id": 963,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG10 Akt. Gec.",
+    "text_2": "Ext. Board DI10 Act. Delay"
+  },
+  {
+    "id": 964,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG11 Kaynağı",
+    "text_2": "Ext. Board DI11 Source"
+  },
+  {
+    "id": 965,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG11 Polaritesi",
+    "text_2": "Ext. Board DI11 Polarity"
+  },
+  {
+    "id": 966,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG11 Aksiyonu",
+    "text_2": "Ext. Board DI11 Action"
+  },
+  {
+    "id": 967,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG11 Kont. Zam.",
+    "text_2": "Ext. Board DI11 Arming"
+  },
+  {
+    "id": 968,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG11 Akt. Gec.",
+    "text_2": "Ext. Board DI11 Act. Delay"
+  },
+  {
+    "id": 969,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG12 Kaynağı",
+    "text_2": "Ext. Board DI12 Source"
+  },
+  {
+    "id": 970,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG12 Polaritesi",
+    "text_2": "Ext. Board DI12 Polarity"
+  },
+  {
+    "id": 971,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG12 Aksiyonu",
+    "text_2": "Ext. Board DI12 Action"
+  },
+  {
+    "id": 972,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG12 Kont. Zam.",
+    "text_2": "Ext. Board DI12 Arming"
+  },
+  {
+    "id": 973,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG12 Akt. Gec.",
+    "text_2": "Ext. Board DI12 Act. Delay"
+  },
+  {
+    "id": 974,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG13 Kaynağı",
+    "text_2": "Ext. Board DI13 Source"
+  },
+  {
+    "id": 975,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG13 Polaritesi",
+    "text_2": "Ext. Board DI13 Polarity"
+  },
+  {
+    "id": 976,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG13 Aksiyonu",
+    "text_2": "Ext. Board DI13 Action"
+  },
+  {
+    "id": 977,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG13 Kont. Zam.",
+    "text_2": "Ext. Board DI13 Arming"
+  },
+  {
+    "id": 978,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG13 Akt. Gec.",
+    "text_2": "Ext. Board DI13 Act. Delay"
+  },
+  {
+    "id": 979,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG14 Kaynağı",
+    "text_2": "Ext. Board DI14 Source"
+  },
+  {
+    "id": 980,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG14 Polaritesi",
+    "text_2": "Ext. Board DI14 Polarity"
+  },
+  {
+    "id": 981,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG14 Aksiyonu",
+    "text_2": "Ext. Board DI14 Action"
+  },
+  {
+    "id": 982,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG14 Kont. Zam.",
+    "text_2": "Ext. Board DI14 Arming"
+  },
+  {
+    "id": 983,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG14 Akt. Gec.",
+    "text_2": "Ext. Board DI14 Act. Delay"
+  },
+  {
+    "id": 984,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG15 Kaynağı",
+    "text_2": "Ext. Board DI15 Source"
+  },
+  {
+    "id": 985,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG15 Polaritesi",
+    "text_2": "Ext. Board DI15 Polarity"
+  },
+  {
+    "id": 986,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG15 Aksiyonu",
+    "text_2": "Ext. Board DI15 Action"
+  },
+  {
+    "id": 987,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG15 Kont. Zam.",
+    "text_2": "Ext. Board DI15 Arming"
+  },
+  {
+    "id": 988,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG15 Akt. Gec.",
+    "text_2": "Ext. Board DI15 Act. Delay"
+  },
+  {
+    "id": 989,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG16 Kaynağı",
+    "text_2": "Ext. Board DI16 Source"
+  },
+  {
+    "id": 990,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG16 Polaritesi",
+    "text_2": "Ext. Board DI16 Polarity"
+  },
+  {
+    "id": 991,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG16 Aksiyonu",
+    "text_2": "Ext. Board DI16 Action"
+  },
+  {
+    "id": 992,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG16 Kont. Zam.",
+    "text_2": "Ext. Board DI16 Arming"
+  },
+  {
+    "id": 993,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG16 Akt. Gec.",
+    "text_2": "Ext. Board DI16 Act. Delay"
+  },
+  {
+    "id": 994,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG17 Kaynağı",
+    "text_2": "Ext. Board DI17 Source"
+  },
+  {
+    "id": 995,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG17 Polaritesi",
+    "text_2": "Ext. Board DI17 Polarity"
+  },
+  {
+    "id": 996,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG17 Aksiyonu",
+    "text_2": "Ext. Board DI17 Action"
+  },
+  {
+    "id": 997,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG17 Kont. Zam.",
+    "text_2": "Ext. Board DI17 Arming"
+  },
+  {
+    "id": 998,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG17 Akt. Gec.",
+    "text_2": "Ext. Board DI17 Act. Delay"
+  },
+  {
+    "id": 999,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG18 Kaynağı",
+    "text_2": "Ext. Board DI18 Source"
+  },
+  {
+    "id": 1000,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG18 Polaritesi",
+    "text_2": "Ext. Board DI18 Polarity"
+  },
+  {
+    "id": 1001,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG18 Aksiyonu",
+    "text_2": "Ext. Board DI18 Action"
+  },
+  {
+    "id": 1002,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG18 Kont. Zam.",
+    "text_2": "Ext. Board DI18 Arming"
+  },
+  {
+    "id": 1003,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG18 Akt. Gec.",
+    "text_2": "Ext. Board DI18 Act. Delay"
+  },
+  {
+    "id": 1004,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG19 Kaynağı",
+    "text_2": "Ext. Board DI19 Source"
+  },
+  {
+    "id": 1005,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG19 Polaritesi",
+    "text_2": "Ext. Board DI19 Polarity"
+  },
+  {
+    "id": 1006,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG19 Aksiyonu",
+    "text_2": "Ext. Board DI19 Action"
+  },
+  {
+    "id": 1007,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG19 Kont. Zam.",
+    "text_2": "Ext. Board DI19 Arming"
+  },
+  {
+    "id": 1008,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG19 Akt. Gec.",
+    "text_2": "Ext. Board DI19 Act. Delay"
+  },
+  {
+    "id": 1009,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG20 Kaynağı",
+    "text_2": "Ext. Board DI20 Source"
+  },
+  {
+    "id": 1010,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG20 Polaritesi",
+    "text_2": "Ext. Board DI20 Polarity"
+  },
+  {
+    "id": 1011,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG20 Aksiyonu",
+    "text_2": "Ext. Board DI20 Action"
+  },
+  {
+    "id": 1012,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG20 Kont. Zam.",
+    "text_2": "Ext. Board DI20 Arming"
+  },
+  {
+    "id": 1013,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gnş. Kartı DG20 Akt. Gec.",
+    "text_2": "Ext. Board DI20 Act. Delay"
   },
   {
     "id": 898,
@@ -7622,5 +8518,1413 @@
     "fontSize": "20",
     "text_1": "DEF Tank Sıcaklığı",
     "text_2": "DEF Tank Temp"
+  },
+  {
+    "id": 1050,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "CANIO Durumu",
+    "text_2": "CANIO Status"
+  },
+  {
+    "id": 1051,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bağlantı Yok",
+    "text_2": "No Link"
+  },
+  {
+    "id": 1052,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG9",
+    "text_2": "EXT. DI9"
+  },
+  {
+    "id": 1053,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG10",
+    "text_2": "EXT. DI10"
+  },
+  {
+    "id": 1054,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG11",
+    "text_2": "EXT. DI11"
+  },
+  {
+    "id": 1055,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG12",
+    "text_2": "EXT. DI12"
+  },
+  {
+    "id": 1056,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG13",
+    "text_2": "EXT. DI13"
+  },
+  {
+    "id": 1057,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG14",
+    "text_2": "EXT. DI14"
+  },
+  {
+    "id": 1058,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG15",
+    "text_2": "EXT. DI15"
+  },
+  {
+    "id": 1059,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG16",
+    "text_2": "EXT. DI16"
+  },
+  {
+    "id": 1060,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG17",
+    "text_2": "EXT. DI17"
+  },
+  {
+    "id": 1061,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG18",
+    "text_2": "EXT. DI18"
+  },
+  {
+    "id": 1062,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG19",
+    "text_2": "EXT. DI19"
+  },
+  {
+    "id": 1063,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GNŞ. DG20",
+    "text_2": "EXT. DI20"
+  },
+  {
+    "id": 1064,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "DG",
+    "text_2": "DI"
+  },
+  {
+    "id": 1065,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "DÇ",
+    "text_2": "DO"
+  },
+  {
+    "id": 1066,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "AG",
+    "text_2": "AI"
+  },
+  {
+    "id": 1082,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Çift Set Bilgisi",
+    "text_2": "Dual Info"
+  },
+  {
+    "id": 1083,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Durum",
+    "text_2": "State"
+  },
+  {
+    "id": 1084,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bağlantı",
+    "text_2": "Link"
+  },
+  {
+    "id": 1085,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bara",
+    "text_2": "Bus"
+  },
+  {
+    "id": 1086,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Çalışma Saati",
+    "text_2": "Run Hours"
+  },
+  {
+    "id": 1087,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Uyarılar",
+    "text_2": "Warnings"
+  },
+  {
+    "id": 1088,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kendi",
+    "text_2": "Own"
+  },
+  {
+    "id": 1089,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı",
+    "text_2": "Peer"
+  },
+  {
+    "id": 1090,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Öncelik",
+    "text_2": "Priority"
+  },
+  {
+    "id": 1091,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Sıra",
+    "text_2": "Order"
+  },
+  {
+    "id": 1092,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Aktif",
+    "text_2": "Active"
+  },
+  {
+    "id": 1093,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Mod",
+    "text_2": "Mode"
+  },
+  {
+    "id": 1094,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Motor",
+    "text_2": "Engine"
+  },
+  {
+    "id": 1095,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GCB Komut",
+    "text_2": "GCB Cmd"
+  },
+  {
+    "id": 1096,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GCB Durum",
+    "text_2": "GCB State"
+  },
+  {
+    "id": 1097,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "MCB Komut",
+    "text_2": "MCB Cmd"
+  },
+  {
+    "id": 1098,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Şebeke Var",
+    "text_2": "Mains OK"
+  },
+  {
+    "id": 1099,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Jen. Hazır",
+    "text_2": "Gen Ready"
+  },
+  {
+    "id": 1100,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ölçüm",
+    "text_2": "Measure"
+  },
+  {
+    "id": 1101,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Alarm",
+    "text_2": "Alarm"
+  },
+  {
+    "id": 1102,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "İşlem",
+    "text_2": "Action"
+  },
+  {
+    "id": 1103,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı Bağlantı",
+    "text_2": "Peer Link"
+  },
+  {
+    "id": 1104,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı GCB Girişi",
+    "text_2": "Peer GCB DI"
+  },
+  {
+    "id": 1105,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı GCB Durumu",
+    "text_2": "Peer GCB State"
+  },
+  {
+    "id": 1106,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gerilim",
+    "text_2": "Voltage"
+  },
+  {
+    "id": 1107,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Frekans",
+    "text_2": "Frequency"
+  },
+  {
+    "id": 1108,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Durum",
+    "text_2": "State"
+  },
+  {
+    "id": 1109,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Çalışma",
+    "text_2": "Run Hours"
+  },
+  {
+    "id": 1110,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kesintisiz Çalışma",
+    "text_2": "Continuous Run"
+  },
+  {
+    "id": 1111,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Transfer",
+    "text_2": "Transfer"
+  },
+  {
+    "id": 1112,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Tekrar",
+    "text_2": "Retry In"
+  },
+  {
+    "id": 1113,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Normal",
+    "text_2": "OK"
+  },
+  {
+    "id": 1114,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kesik",
+    "text_2": "Lost"
+  },
+  {
+    "id": 1115,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Açık",
+    "text_2": "Open"
+  },
+  {
+    "id": 1116,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kapalı",
+    "text_2": "Closed"
+  },
+  {
+    "id": 1117,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Belirsiz",
+    "text_2": "Unknown"
+  },
+  {
+    "id": 1118,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yok",
+    "text_2": "None"
+  },
+  {
+    "id": 1119,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Evet",
+    "text_2": "Yes"
+  },
+  {
+    "id": 1120,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Hayır",
+    "text_2": "No"
+  },
+  {
+    "id": 1121,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Şebeke",
+    "text_2": "Mains"
+  },
+  {
+    "id": 1122,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bara",
+    "text_2": "Bus"
+  },
+  {
+    "id": 1123,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gerilimsiz",
+    "text_2": "Dead"
+  },
+  {
+    "id": 1124,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gerilimli",
+    "text_2": "Live"
+  },
+  {
+    "id": 1125,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ölçüm Yok",
+    "text_2": "No Measure"
+  },
+  {
+    "id": 1126,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Öncelik",
+    "text_2": "Priority"
+  },
+  {
+    "id": 1127,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Eşit Saat",
+    "text_2": "Equal Hours"
+  },
+  {
+    "id": 1128,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kapalı",
+    "text_2": "Off"
+  },
+  {
+    "id": 1129,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Otomatik",
+    "text_2": "Auto"
+  },
+  {
+    "id": 1130,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Test",
+    "text_2": "Test"
+  },
+  {
+    "id": 1131,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Manuel",
+    "text_2": "Manual"
+  },
+  {
+    "id": 1132,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yok",
+    "text_2": "None"
+  },
+  {
+    "id": 1133,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Uyarı",
+    "text_2": "Warning"
+  },
+  {
+    "id": 1134,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yük Atma",
+    "text_2": "Load Dump"
+  },
+  {
+    "id": 1135,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Durdurucu",
+    "text_2": "Shutdown"
+  },
+  {
+    "id": 1136,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yok",
+    "text_2": "None"
+  },
+  {
+    "id": 1137,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yol Veriyor",
+    "text_2": "Starting"
+  },
+  {
+    "id": 1138,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GCB Kapama",
+    "text_2": "GCB Closing"
+  },
+  {
+    "id": 1139,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yük Alıyor",
+    "text_2": "Taking Load"
+  },
+  {
+    "id": 1140,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yük Veriyor",
+    "text_2": "Giving Load"
+  },
+  {
+    "id": 1141,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Beklemede",
+    "text_2": "Idle"
+  },
+  {
+    "id": 1142,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gelen Başlıyor",
+    "text_2": "Incoming Start"
+  },
+  {
+    "id": 1143,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Senkronlanıyor",
+    "text_2": "Synchronizing"
+  },
+  {
+    "id": 1144,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Paralel Çalışma",
+    "text_2": "Parallel Run"
+  },
+  {
+    "id": 1145,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Tamamlandı",
+    "text_2": "Done"
+  },
+  {
+    "id": 1146,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Devrediliyor",
+    "text_2": "Handing Over"
+  },
+  {
+    "id": 1147,
+    "pixel": 185,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GCB Açılıyor",
+    "text_2": "Opening GCB"
+  },
+  {
+    "id": 1148,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Aynı Öncelik No",
+    "text_2": "Identity Clash"
+  },
+  {
+    "id": 1149,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Politika Uyumsuz",
+    "text_2": "Policy Mismatch"
+  },
+  {
+    "id": 1150,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı GCB Girişi Atanmadı",
+    "text_2": "Peer GCB DI Not Assigned"
+  },
+  {
+    "id": 1151,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "CAN Port Çakışması",
+    "text_2": "CAN Port Conflict"
+  },
+  {
+    "id": 1152,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Şebeke Senkronu Seçili",
+    "text_2": "Mains Sync Selected"
+  },
+  {
+    "id": 1153,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ölçüm Seçici DO Atanmadı",
+    "text_2": "Meas. Selector DO Not Assigned"
+  },
+  {
+    "id": 1209,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Dönüşüm Ayarı Uyumsuz",
+    "text_2": "Rotation Setting Mismatch"
+  },
+  {
+    "id": 1154,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Uyarı Yok",
+    "text_2": "No Warning"
+  },
+  {
+    "id": 1155,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bara Canlı GCB Kapatılmadı",
+    "text_2": "Bus Live GCB Not Closed"
+  },
+  {
+    "id": 1156,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kapatma Denemesi Bırakıldı",
+    "text_2": "GCB Close Attempt Abandoned"
+  },
+  {
+    "id": 1157,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Şebeke Değeri Baradan",
+    "text_2": "Mains Values Show Bus"
+  },
+  {
+    "id": 1158,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kapanmadı Karşı Devraldı",
+    "text_2": "Close Timeout Peer Takes Over"
+  },
+  {
+    "id": 1159,
+    "pixel": 100,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kontaktörler",
+    "text_2": "Breakers"
+  },
+  {
+    "id": 1160,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Senkron Devir",
+    "text_2": "Sync Transfer"
+  },
+  {
+    "id": 1161,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gelen",
+    "text_2": "Incoming"
+  },
+  {
+    "id": 1162,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Giden",
+    "text_2": "Outgoing"
+  },
+  {
+    "id": 1163,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Senkron Bekleniyor",
+    "text_2": "Waiting For Sync"
+  },
+  {
+    "id": 1164,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "GCB Kapatılıyor",
+    "text_2": "Closing GCB"
+  },
+  {
+    "id": 1165,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Devir Tamamlandı",
+    "text_2": "Transfer Done"
+  },
+  {
+    "id": 1166,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Senkron İptal",
+    "text_2": "Sync Aborted"
+  },
+  {
+    "id": 1167,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Senkron Zaman Aşımı",
+    "text_2": "Sync Timeout"
+  },
+  {
+    "id": 1168,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Açı",
+    "text_2": "Angle"
+  },
+  {
+    "id": 1169,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Frek.",
+    "text_2": "Freq."
+  },
+  {
+    "id": 1170,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Gerilim",
+    "text_2": "Volt."
+  },
+  {
+    "id": 1171,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Jen.",
+    "text_2": "Gen"
+  },
+  {
+    "id": 1172,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kalan",
+    "text_2": "Left"
+  },
+  {
+    "id": 1173,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yavaş",
+    "text_2": "Slow"
+  },
+  {
+    "id": 1174,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Hızlı",
+    "text_2": "Fast"
+  },
+  {
+    "id": 1175,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Transfer Yok",
+    "text_2": "No Transfer"
+  },
+  {
+    "id": 1176,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Sınır",
+    "text_2": "Limit"
+  },
+  {
+    "id": 1177,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Dual",
+    "text_2": "Dual"
+  },
+  {
+    "id": 1178,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Modül Fonksiyonu",
+    "text_2": "Module Function"
+  },
+  {
+    "id": 1179,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Çalışma Önceliği",
+    "text_2": "Priority"
+  },
+  {
+    "id": 1180,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Eşit Yaşlanma Modu",
+    "text_2": "Equal Aging Mode"
+  },
+  {
+    "id": 1181,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Dönüşüm Süresi",
+    "text_2": "Rotation Time"
+  },
+  {
+    "id": 1182,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Maks. Frekans Farkı",
+    "text_2": "Max Freq. Diff."
+  },
+  {
+    "id": 1183,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Maks. Gerilim Farkı",
+    "text_2": "Max Volt. Diff."
+  },
+  {
+    "id": 1184,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Senk. Maks. Bekleme",
+    "text_2": "Sync Max Wait"
+  },
+  {
+    "id": 1185,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Senk. Geçiş Zamanı",
+    "text_2": "Sync Transition Time"
+  },
+  {
+    "id": 1186,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kontaktör Gecikmesi",
+    "text_2": "Contactor Delay"
+  },
+  {
+    "id": 1187,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Aktarma Zamanı",
+    "text_2": "Transfer Time"
+  },
+  {
+    "id": 1188,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "CAN UKB Seçimi",
+    "text_2": "CAN UKB Selection"
+  },
+  {
+    "id": 1189,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Jen. Bağlantı Tipi",
+    "text_2": "Gen. Connection Type"
+  },
+  {
+    "id": 1190,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Şeb. Bağlantı Tipi",
+    "text_2": "Mains Connection Type"
+  },
+  {
+    "id": 1191,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "saat",
+    "text_2": "h"
+  },
+  {
+    "id": 1192,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "msn",
+    "text_2": "ms"
+  },
+  {
+    "id": 1193,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "AMF",
+    "text_2": "AMF"
+  },
+  {
+    "id": 1194,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "MSU",
+    "text_2": "MSU"
+  },
+  {
+    "id": 1195,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Çift AMF-L",
+    "text_2": "Dual AMF-L"
+  },
+  {
+    "id": 1196,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kapalı",
+    "text_2": "Off"
+  },
+  {
+    "id": 1197,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Açık",
+    "text_2": "On"
+  },
+  {
+    "id": 1198,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Pasif",
+    "text_2": "Passive"
+  },
+  {
+    "id": 1199,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "İzleme",
+    "text_2": "Monitoring"
+  },
+  {
+    "id": 1200,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "IO Jen. Üzerinde",
+    "text_2": "IO On Generator"
+  },
+  {
+    "id": 1201,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Faz-Nötr",
+    "text_2": "Phase-Neutral"
+  },
+  {
+    "id": 1202,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Faz-Faz",
+    "text_2": "Phase-Phase"
+  },
+  {
+    "id": 1203,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "U-V-PE",
+    "text_2": "U-V-PE"
+  },
+  {
+    "id": 1204,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Faz-Nötr",
+    "text_2": "Phase-Neutral"
+  },
+  {
+    "id": 1205,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Faz-Faz",
+    "text_2": "Phase-Phase"
+  },
+  {
+    "id": 1206,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "R-S-PE",
+    "text_2": "R-S-PE"
+  },
+  {
+    "id": 1208,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "dk",
+    "text_2": "min"
+  },
+  {
+    "id": 1210,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Özet",
+    "text_2": "Summary"
+  },
+  {
+    "id": 1211,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yükteki",
+    "text_2": "On Load"
+  },
+  {
+    "id": 1212,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Sıradaki",
+    "text_2": "Next On Load"
+  },
+  {
+    "id": 1213,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Devire Kalan",
+    "text_2": "Transfer In"
+  },
+  {
+    "id": 1214,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Devir Engeli",
+    "text_2": "Transfer Block"
+  },
+  {
+    "id": 1215,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yok",
+    "text_2": "None"
+  },
+  {
+    "id": 1216,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Dönüşüm Kapalı",
+    "text_2": "Rotation Off"
+  },
+  {
+    "id": 1217,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bağlantı Kesik",
+    "text_2": "Link Lost"
+  },
+  {
+    "id": 1218,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı Sayaç Yok",
+    "text_2": "No Peer Counters"
+  },
+  {
+    "id": 1219,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Ayar Uyumsuz",
+    "text_2": "Setting Mismatch"
+  },
+  {
+    "id": 1220,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "AUTO Değil",
+    "text_2": "Not In AUTO"
+  },
+  {
+    "id": 1221,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Şebeke Var",
+    "text_2": "Mains Present"
+  },
+  {
+    "id": 1222,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Denetim Hatası",
+    "text_2": "Supervision Fault"
+  },
+  {
+    "id": 1223,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Alarm Var",
+    "text_2": "Alarm Active"
+  },
+  {
+    "id": 1224,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Tekrar Bekleniyor",
+    "text_2": "Retry Wait"
+  },
+  {
+    "id": 1225,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Son İptal",
+    "text_2": "Last Abort"
+  },
+  {
+    "id": 1226,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yok",
+    "text_2": "None"
+  },
+  {
+    "id": 1227,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Zaman Aşımı",
+    "text_2": "Timed Out"
+  },
+  {
+    "id": 1228,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bağlantı Kesik",
+    "text_2": "Link Lost"
+  },
+  {
+    "id": 1229,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Şebeke Var",
+    "text_2": "Mains Present"
+  },
+  {
+    "id": 1230,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "MCB Kapalı",
+    "text_2": "MCB Closed"
+  },
+  {
+    "id": 1231,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Bara Ölçüm Hatası",
+    "text_2": "Bus Measurement Fault"
+  },
+  {
+    "id": 1232,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı GCB Uyumsuz",
+    "text_2": "Peer GCB Mismatch"
+  },
+  {
+    "id": 1233,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Karşı GCB Kapalı Değil",
+    "text_2": "Peer GCB Not Closed"
+  },
+  {
+    "id": 1234,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kapatma Engelli",
+    "text_2": "Close Blocked"
+  },
+  {
+    "id": 1235,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "AUTO Değil",
+    "text_2": "Not In AUTO"
+  },
+  {
+    "id": 1236,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Alarm Var",
+    "text_2": "Alarm Active"
+  },
+  {
+    "id": 1237,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Jen. Kararsız",
+    "text_2": "Gen Not Steady"
+  },
+  {
+    "id": 1238,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "K2 Ölçümü Kayboldu",
+    "text_2": "K2 Sample Lost"
+  },
+  {
+    "id": 1239,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Görev Gecikmesi",
+    "text_2": "Task Stall"
+  },
+  {
+    "id": 1240,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Transfer Koşulu Kalktı",
+    "text_2": "Transfer Condition Lost"
+  },
+  {
+    "id": 1241,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Dual Durdu",
+    "text_2": "Dual Stopped"
   }
 ]
