@@ -9926,5 +9926,53 @@
     "fontSize": "20",
     "text_1": "Dual Durdu",
     "text_2": "Dual Stopped"
+  },
+  {
+    "id": 1242,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Çağrılıyor",
+    "text_2": "Requested"
+  },
+  {
+    "id": 1243,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Devralıyor",
+    "text_2": "Taking Over"
+  },
+  {
+    "id": 1244,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Yük Devralınıyor",
+    "text_2": "Taking Over Load"
+  },
+  {
+    "id": 1245,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "sa",
+    "text_2": "h"
+  },
+  {
+    "id": 1246,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "dk",
+    "text_2": "m"
+  },
+  {
+    "id": 1247,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "sn",
+    "text_2": "s"
   }
 ]

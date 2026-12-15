@@ -28233,6 +28233,52 @@
         "relation": []
       },
       {
+        "id": 667,
+        "version": 1027,
+        "name": "Generator Priority Selection",
+        "group": "Generator",
+        "unit": "",
+        "modbusAddress": 234,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 1,
+        "maxValue": 2,
+        "defaultValue": 1,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "This parameter determines which generator will operate first in systems where multiple generators run in parallel.",
+        "relation": []
+      },
+      {
+        "id": 668,
+        "version": 1027,
+        "name": "Generator Equal Aging Mode Selection",
+        "group": "Generator",
+        "unit": "",
+        "modbusAddress": 235,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 1,
+        "defaultValue": 0,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "This parameter selects whether the generators operating in parallel will use equal aging (runtime balancing) mode. If the parameter is set to 0 priority mode, generator operates according to the assigned priority. If the parameter is set to 1 equal aging mode, the generator with the lowest operating hours is prioritized.",
+        "relation": []
+      },
+      {
         "id": 3001,
         "version": 1011,
         "name": "Mains R-S Voltage",
