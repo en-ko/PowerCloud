@@ -115,7 +115,10 @@
         },
         "readOnly": false,
         "comment": "-",
-        "relation": []
+        "relation": [
+          { "relatedParamId": 74, "operation": "-", "operationValue": 0.205, "condition": "gt", "errorType": "block",
+            "message": "Boost voltage must be more than 0.2 V above Absorption voltage (P74)." }
+        ]
       },
       {
         "id": 5,
@@ -1319,7 +1322,12 @@
         },
         "readOnly": false,
         "comment": "Charger mode voltage setting",
-        "relation": []
+        "relation": [
+          { "relatedParamId": 76, "operation": "-", "operationValue": 0.205, "condition": "gt", "errorType": "block",
+            "message": "Absorption voltage must be more than 0.2 V above Float voltage (P76)." },
+          { "relatedParamId": 4, "operation": "+", "operationValue": 0.41, "condition": "lt", "errorType": "block",
+            "message": "Absorption voltage must be more than 0.2 V below Boost voltage (P4)." }
+        ]
       },
       {
         "id": 75,
@@ -1365,7 +1373,10 @@
         },
         "readOnly": false,
         "comment": "Float charge voltage",
-        "relation": []
+        "relation": [
+          { "relatedParamId": 74, "operation": "+", "operationValue": 0.205, "condition": "lt", "errorType": "block",
+            "message": "Float voltage must be more than 0.2 V below Absorption voltage (P74)." }
+        ]
       },
       {
         "id": 77,
@@ -1378,7 +1389,7 @@
         "coef": -2,
         "signed": false,
         "view": "decimal",
-        "minValue": 0,
+        "minValue": 70,
         "maxValue": 300,
         "defaultValue": 100,
         "valueMask": [],
