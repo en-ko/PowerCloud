@@ -1126,7 +1126,7 @@
         "view": "",
         "minValue": 0,
         "maxValue": 4,
-        "defaultValue": 2,
+        "defaultValue": 4,
         "valueMask": [
           {
             "value": 0,
@@ -12034,6 +12034,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -12332,6 +12336,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -12634,6 +12642,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -12932,6 +12944,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -13234,6 +13250,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -13534,6 +13554,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -13832,6 +13856,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -14240,6 +14268,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -15125,6 +15157,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -15998,6 +16034,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -16881,6 +16921,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -17991,6 +18035,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -18209,6 +18257,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -18431,6 +18483,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -18649,6 +18705,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -18871,6 +18931,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -19089,6 +19153,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -19311,6 +19379,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -19529,6 +19601,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -25488,6 +25564,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -25706,6 +25786,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -25928,6 +26012,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -26146,6 +26234,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -26368,6 +26460,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -26586,6 +26682,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -26808,6 +26908,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -27026,6 +27130,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -27248,6 +27356,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -27466,6 +27578,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -27688,6 +27804,10 @@
             "mask": "AVR Voltage Selection"
           },
           {
+            "value": 10,
+            "mask": "Auto Button Simulation"
+          },
+          {
             "value": 13,
             "mask": "Start Button Simulation"
           },
@@ -27906,6 +28026,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -28230,6 +28354,128 @@
         },
         "readOnly": false,
         "comment": "When the GCB of the loaded generator has been closed continuously for this time the load is handed over to the peer by synchronous transfer. The unit is set by Dual Rotation Time Unit. 0 disables rotation.",
+        "relation": []
+      },
+      {
+        "id": 666,
+        "version": 1046,
+        "name": "Dual Rotation Time Unit",
+        "group": "Generator",
+        "unit": "",
+        "modbusAddress": 237,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 1,
+        "defaultValue": 0,
+        "valueMask": [
+          {
+            "value": 0,
+            "mask": "Hour"
+          },
+          {
+            "value": 1,
+            "mask": "Minute"
+          }
+        ],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "Selects the unit of Dual Rotation Time. 0 = Hour. 1 = Minute. With Minute the transfer retry delay is 1 minute.",
+        "relation": []
+      },
+      {
+        "id": 667,
+        "version": 1027,
+        "name": "Generator Priority Selection",
+        "group": "Generator",
+        "unit": "",
+        "modbusAddress": 234,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 1,
+        "maxValue": 2,
+        "defaultValue": 1,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "This parameter determines which generator will operate first in systems where multiple generators run in parallel.",
+        "relation": []
+      },
+      {
+        "id": 668,
+        "version": 1027,
+        "name": "Generator Equal Aging Mode Selection",
+        "group": "Generator",
+        "unit": "",
+        "modbusAddress": 235,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 1,
+        "defaultValue": 0,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "This parameter selects whether the generators operating in parallel will use equal aging (runtime balancing) mode. If the parameter is set to 0 priority mode, generator operates according to the assigned priority. If the parameter is set to 1 equal aging mode, the generator with the lowest operating hours is prioritized.",
+        "relation": []
+      },
+      {
+        "id": 669,
+        "version": 1046,
+        "name": "Startup Mode",
+        "group": "Engine",
+        "unit": "",
+        "modbusAddress": 373,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 4,
+        "defaultValue": 4,
+        "valueMask": [
+          {
+            "value": 0,
+            "mask": "Stop Mode"
+          },
+          {
+            "value": 1,
+            "mask": "Auto Mode"
+          },
+          {
+            "value": 2,
+            "mask": "Test Mode"
+          },
+          {
+            "value": 3,
+            "mask": "Manual Mode"
+          },
+          {
+            "value": 4,
+            "mask": "Last Mode"
+          }
+        ],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "Selects the mode the device starts in after power-up. When Last Mode is selected the device starts in the mode it was in before the power was cut.",
         "relation": []
       },
       {
