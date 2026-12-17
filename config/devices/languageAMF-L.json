@@ -4728,6 +4728,14 @@
     "text_2": "Preheat Temp. Limit"
   },
   {
+    "id": 1248,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Açılış Modu",
+    "text_2": "Startup Mode"
+  },
+  {
     "id": 429,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
