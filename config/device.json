@@ -388,5 +388,28 @@
     "type": "device",
     "deviceType": "Generator",
     "bMAddress": 10068
+  },
+    {
+    "name": "Milkmeter-M",
+    "fileVersion": 1,
+    "type": "device",
+    "background" :{
+      "backgroundImage": true,
+      "imageSize": {
+        "width": 108,
+        "height": 108
+      },
+      "screenSize": {
+        "width": 320,
+        "height": 240
+      },
+      "backgroundColor": true,
+      "progressBarColor": true,
+      "maxPacketSize": 64,
+      "qrCode": true,
+      "qrCodeMaxLength": 1500,
+      "rgbaFormat": "bgra"
+    },
+    "bMAddress": 1117
   }
 ]
