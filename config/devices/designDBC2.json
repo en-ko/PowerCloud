@@ -415,21 +415,6 @@
     "valueDecimalPlaces": 1
   },
   {
-    "object": "datacardgroup",
-    "page": 1,
-    "row": 2,
-    "side": "left",
-    "width": "260px",
-    "name": "Device BL/FW/Model",
-    "showUnits": false,
-    "separator": ":",
-    "paramId": [
-      9974,
-      9975,
-      29
-    ]
-  },
-  {
     "object": "datacard",
     "page": 1,
     "row": 3,
@@ -991,70 +976,68 @@
       }
     ]
   },
-
-{
-  "object": "text",
-  "page": 3,
-  "row": 2,
-  "side": "left",
-  "width": "340px",
-  "height": "40px",
-  "name": "Return To Factory Parameters",
-  "nameFontSize": "16px",
-  "nameIsBold": true,
-  "conditions": [
-    {
-      "conditionParamId": 9941,
-      "compareValue": "4",
-      "operator": "neq",
-      "isHidden": true
-    }
-  ]
-},
-{
-  "object": "button",
-  "page": 3,
-  "row": 3,
-  "side": "left",
-  "width": "100px",
-  "name": "User Reset",
-  "actionType": "setValue",
-  "actionParamId": 41,
-  "actionValue": 2, 
-  "conditions": [
+  {
+    "object": "text",
+    "page": 3,
+    "row": 2,
+    "side": "center",
+    "width": "340px",
+    "height": "40px",
+    "name": "Return To Factory Parameters",
+    "nameFontSize": "16px",
+    "nameIsBold": true,
+    "conditions": [
       {
         "conditionParamId": 9941,
         "compareValue": "4",
         "operator": "neq",
         "isHidden": true
       }
-  ]
-},
-{
-  "object": "button",
-  "page": 3,
-  "row": 3,
-  "side": "left",
-  "width": "100px",
-  "name": "ENKO Reset",
-  "actionType": "setValue",
-  "actionParamId": 41,
-  "actionValue": 1, 
-  "conditions": [
+    ]
+  },
+  {
+    "object": "button",
+    "page": 3,
+    "row": 3,
+    "side": "center",
+    "width": "100px",
+    "name": "User Reset",
+    "actionType": "setValue",
+    "actionParamId": 41,
+    "actionValue": 2,
+    "conditions": [
       {
         "conditionParamId": 9941,
         "compareValue": "4",
         "operator": "neq",
         "isHidden": true
       }
-  ]
-},
-
-{
+    ]
+  },
+  {
+    "object": "button",
+    "page": 3,
+    "row": 3,
+    "side": "center",
+    "width": "100px",
+    "name": "ENKO Reset",
+    "actionType": "setValue",
+    "actionParamId": 41,
+    "actionValue": 1,
+    "conditions": [
+      {
+        "conditionParamId": 9941,
+        "compareValue": "4",
+        "operator": "neq",
+        "isHidden": true
+      }
+    ]
+  },
+  {
     "object": "table",
     "page": 3,
     "row": 1,
-    "height": "700px",
+    "height": "650px",
     "width": "1000px",
     "side": "center",
     "order": "group",
@@ -1090,7 +1073,7 @@
     "object": "table",
     "page": 3,
     "row": 1,
-    "height": "700px",
+    "height": "650px",
     "width": "1000px",
     "side": "center",
     "order": "group",
@@ -1125,7 +1108,7 @@
     "object": "table",
     "page": 3,
     "row": 1,
-    "height": "700px",
+    "height": "650px",
     "width": "1000px",
     "side": "center",
     "order": "group",
@@ -1165,7 +1148,7 @@
     "object": "table",
     "page": 3,
     "row": 1,
-    "height": "700px",
+    "height": "650px",
     "width": "1000px",
     "side": "center",
     "order": "group",
