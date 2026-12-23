@@ -264,7 +264,7 @@
   },
   {
     "name": "DBC2",
-    "fileVersion": 5,
+    "fileVersion": 6,
     "type": "device",
     "deviceType": "Generator",
     "enableGClassTest" : false,
