@@ -1403,7 +1403,7 @@
           "operationValue": ""
         },
         "readOnly": false,
-        "comment": "The starter is stopped when the generator voltage rises above the set value. If the value is set to 60 the function will become inactive.",
+        "comment": "The starter is stopped when the generator voltage rises above the set value. If the value is set to 60 the function will become inactive. The value is a line-to-line voltage. With a single phase connection the measured line-to-neutral voltage is multiplied by 1.73 before the comparison (a 300 V setting equals 173 V line-to-neutral).",
         "relation": []
       },
       {
@@ -28607,7 +28607,7 @@
         "view": "",
         "minValue": 0,
         "maxValue": 4,
-        "defaultValue": 4,
+        "defaultValue": 0,
         "valueMask": [
           {
             "value": 0,
