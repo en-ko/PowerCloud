@@ -5224,7 +5224,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -5734,6 +5734,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -6112,7 +6116,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 6,
         "valueMask": [
           {
@@ -6622,6 +6626,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -7000,7 +7008,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 1,
         "valueMask": [
           {
@@ -7510,6 +7518,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -7888,7 +7900,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 2,
         "valueMask": [
           {
@@ -8398,6 +8410,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -8776,7 +8792,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 9,
         "valueMask": [
           {
@@ -9286,6 +9302,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -9664,7 +9684,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 10,
         "valueMask": [
           {
@@ -10174,6 +10194,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -10552,7 +10576,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -11062,6 +11086,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -11440,7 +11468,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 71,
         "valueMask": [
           {
@@ -11950,6 +11978,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -14559,7 +14591,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14605,7 +14637,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14651,7 +14683,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14697,7 +14729,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14743,7 +14775,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14789,7 +14821,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14835,7 +14867,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14881,7 +14913,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14927,7 +14959,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14973,7 +15005,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15446,7 +15478,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15492,7 +15524,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15538,7 +15570,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15584,7 +15616,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15630,7 +15662,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15676,7 +15708,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15722,7 +15754,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15768,7 +15800,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15814,7 +15846,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15860,7 +15892,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16325,7 +16357,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16371,7 +16403,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16417,7 +16449,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16463,7 +16495,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16509,7 +16541,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16555,7 +16587,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16601,7 +16633,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16647,7 +16679,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16693,7 +16725,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16739,7 +16771,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17212,7 +17244,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17258,7 +17290,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17304,7 +17336,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17350,7 +17382,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17396,7 +17428,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17442,7 +17474,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17488,7 +17520,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17534,7 +17566,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17580,7 +17612,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17626,7 +17658,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -19877,7 +19909,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -20387,6 +20419,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -20441,7 +20477,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -20951,6 +20987,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -21005,7 +21045,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -21515,6 +21555,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -21569,7 +21613,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -22079,6 +22123,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -22133,7 +22181,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -22643,6 +22691,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -22697,7 +22749,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -23207,6 +23259,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -23261,7 +23317,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -23771,6 +23827,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -23825,7 +23885,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -24335,6 +24395,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -28408,7 +28472,7 @@
           "operationValue": ""
         },
         "readOnly": false,
-        "comment": "In the cold start sequence the time the preheater output stays on after the engine starts.",
+        "comment": "In the cold start sequence the time the preheater output stays on after the grid heater turns off.",
         "relation": []
       },
       {
@@ -28572,6 +28636,29 @@
         },
         "readOnly": false,
         "comment": "Selects the mode the device starts in after power-up. When Last Mode is selected the device starts in the mode it was in before the power was cut.",
+        "relation": []
+      },
+      {
+        "id": 670,
+        "version": 1046,
+        "name": "Grid Heater Time",
+        "group": "Engine Timer",
+        "unit": "sec",
+        "modbusAddress": 643,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 1800,
+        "defaultValue": 0,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "In the cold start sequence the time the grid heater output stays on after the engine starts.",
         "relation": []
       },
       {

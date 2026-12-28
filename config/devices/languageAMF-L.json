@@ -1240,6 +1240,14 @@
     "text_2": "Measurement Selector"
   },
   {
+    "id": 1253,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Grid Isıtıcı",
+    "text_2": "Grid Heater"
+  },
+  {
     "id": 96,
     "pixel": 100,
     "font": "Arial Rounded MT Bold",
@@ -5216,6 +5224,14 @@
     "text_2": "Preheater Time"
   },
   {
+    "id": 1254,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Grid Isıtıcı Süresi",
+    "text_2": "Grid Heater Time"
+  },
+  {
     "id": 484,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
@@ -6576,6 +6592,14 @@
     "text_2": "AI1 Sender Value10"
   },
   {
+    "id": 1249,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "AG1 Müşir Ofseti (ohm)",
+    "text_2": "AI1 Sensor Offset (ohm)"
+  },
+  {
     "id": 620,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
@@ -6798,6 +6822,14 @@
     "fontSize": "20",
     "text_1": "AG2 Sensör Değeri10",
     "text_2": "AI2 Sender Value10"
+  },
+  {
+    "id": 1250,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "AG2 Müşir Ofseti (ohm)",
+    "text_2": "AI2 Sensor Offset (ohm)"
   },
   {
     "id": 648,
@@ -7024,6 +7056,14 @@
     "text_2": "AI3 Sender Value10"
   },
   {
+    "id": 1251,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "AG3 Müşir Ofseti (ohm)",
+    "text_2": "AI3 Sensor Offset (ohm)"
+  },
+  {
     "id": 676,
     "pixel": 290,
     "font": "Arial Rounded MT Bold",
@@ -7246,6 +7286,14 @@
     "fontSize": "20",
     "text_1": "AG4 Sensör Değeri10",
     "text_2": "AI4 Sender Value10"
+  },
+  {
+    "id": 1252,
+    "pixel": 290,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "AG4 Müşir Ofseti (ohm)",
+    "text_2": "AI4 Sensor Offset (ohm)"
   },
   {
     "id": 729,
