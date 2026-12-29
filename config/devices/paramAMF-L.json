@@ -1126,7 +1126,7 @@
         "view": "",
         "minValue": 0,
         "maxValue": 4,
-        "defaultValue": 2,
+        "defaultValue": 4,
         "valueMask": [
           {
             "value": 0,
@@ -1403,7 +1403,7 @@
           "operationValue": ""
         },
         "readOnly": false,
-        "comment": "The starter is stopped when the generator voltage rises above the set value. If the value is set to 60 the function will become inactive.",
+        "comment": "The starter is stopped when the generator voltage rises above the set value. If the value is set to 60 the function will become inactive. The value is a line-to-line voltage. With a single phase connection the measured line-to-neutral voltage is multiplied by 1.73 before the comparison (a 300 V setting equals 173 V line-to-neutral).",
         "relation": []
       },
       {
@@ -1976,7 +1976,7 @@
       {
         "id": 91,
         "version": 1011,
-        "name": "Coolant Fan High Limiit",
+        "name": "Coolant Fan High Limit",
         "group": "Engine",
         "unit": "°C",
         "modbusAddress": 327,
@@ -2424,7 +2424,7 @@
       {
         "id": 107,
         "version": 1011,
-        "name": "Maintenance Alarm(Oil) Action",
+        "name": "Maintenance Alarm(Common) Action",
         "group": "Engine",
         "unit": "",
         "modbusAddress": 343,
@@ -2468,7 +2468,7 @@
       {
         "id": 108,
         "version": 1011,
-        "name": "Maintenance Alarm(Air) Action",
+        "name": "Maintenance Alarm(Oil) Action",
         "group": "Engine",
         "unit": "",
         "modbusAddress": 344,
@@ -2512,7 +2512,7 @@
       {
         "id": 109,
         "version": 1011,
-        "name": "Maintenance Alarm(Fuel) Action",
+        "name": "Maintenance Alarm(Air) Action",
         "group": "Engine",
         "unit": "",
         "modbusAddress": 345,
@@ -2556,7 +2556,7 @@
       {
         "id": 110,
         "version": 1011,
-        "name": "Maintenance Alarm(Common) Action",
+        "name": "Maintenance Alarm(Fuel) Action",
         "group": "Engine",
         "unit": "",
         "modbusAddress": 346,
@@ -2835,7 +2835,7 @@
       {
         "id": 121,
         "version": 1026,
-        "name": "Mains Circuit Break Close Ouput Pulse Time",
+        "name": "Mains Circuit Breaker Close Output Pulse Time",
         "group": "Mains Timer",
         "unit": "sec",
         "modbusAddress": 402,
@@ -2858,7 +2858,7 @@
       {
         "id": 122,
         "version": 1026,
-        "name": "Mains Circuit Break Open Ouput Pulse Time",
+        "name": "Mains Circuit Breaker Open Output Pulse Time",
         "group": "Mains Timer",
         "unit": "sec",
         "modbusAddress": 403,
@@ -2994,6 +2994,52 @@
         "relation": []
       },
       {
+        "id": 128,
+        "version": 1011,
+        "name": "Generator Circuit Breaker Close Output Pulse Time",
+        "group": "Generator Timer",
+        "unit": "sec",
+        "modbusAddress": 505,
+        "dataLength": 1,
+        "coef": -1,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 50,
+        "defaultValue": 0,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "Close output pulse duration for the generator circuit breaker.",
+        "relation": []
+      },
+      {
+        "id": 129,
+        "version": 1011,
+        "name": "Generator Circuit Breaker Open Output Pulse Time",
+        "group": "Generator Timer",
+        "unit": "sec",
+        "modbusAddress": 506,
+        "dataLength": 1,
+        "coef": -1,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 50,
+        "defaultValue": 0,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "Open output pulse duration for the generator circuit breaker.",
+        "relation": []
+      },
+      {
         "id": 130,
         "version": 1011,
         "name": "Generator Phase Sequence Failure Delay",
@@ -3113,7 +3159,7 @@
         "version": 1011,
         "name": "Synchronous Transition Contactor Delay",
         "group": "Generator Timer",
-        "unit": "sec",
+        "unit": "ms",
         "modbusAddress": 512,
         "dataLength": 1,
         "coef": 0,
@@ -3341,9 +3387,9 @@
       {
         "id": 147,
         "version": 1011,
-        "name": "Stop Selenoid Timer",
+        "name": "Stop Solenoid Timer",
         "group": "Engine Timer",
-        "unit": "",
+        "unit": "sec",
         "modbusAddress": 611,
         "dataLength": 1,
         "coef": -1,
@@ -3596,7 +3642,7 @@
         "version": 1011,
         "name": "Engine Over Speed Alarm Delay",
         "group": "Engine Timer",
-        "unit": "",
+        "unit": "sec",
         "modbusAddress": 629,
         "dataLength": 1,
         "coef": -1,
@@ -3619,7 +3665,7 @@
         "version": 1011,
         "name": "Engine Under Speed Alarm Delay",
         "group": "Engine Timer",
-        "unit": "",
+        "unit": "sec",
         "modbusAddress": 630,
         "dataLength": 1,
         "coef": -1,
@@ -3936,6 +3982,38 @@
         "relation": []
       },
       {
+        "id": 195,
+        "version": 1011,
+        "name": "J1939 Baud Rate",
+        "group": "Communication",
+        "unit": "",
+        "modbusAddress": 1002,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 1,
+        "defaultValue": 0,
+        "valueMask": [
+          {
+            "value": 0,
+            "mask": "250 kbit/s"
+          },
+          {
+            "value": 1,
+            "mask": "500 kbit/s"
+          }
+        ],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "It is the parameter where J1939 Baud Rate selection is made.",
+        "relation": []
+      },
+      {
         "id": 199,
         "version": 1011,
         "name": "ECU Speed Control Enable",
@@ -4083,7 +4161,7 @@
           "operationValue": ""
         },
         "readOnly": false,
-        "comment": "Engine speed correction ratio selection.",
+        "comment": "Value 50 applies no correction. Each step shifts the frequency target by 0.1 Hz. Used only with Volvo Penta EMS2.",
         "relation": []
       },
       {
@@ -5146,7 +5224,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -5175,7 +5253,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -5183,7 +5261,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -5191,7 +5269,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -5423,7 +5501,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -5439,7 +5517,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -5656,6 +5734,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -6034,7 +6116,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 6,
         "valueMask": [
           {
@@ -6063,7 +6145,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -6071,7 +6153,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -6079,7 +6161,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -6311,7 +6393,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -6327,7 +6409,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -6544,6 +6626,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -6922,7 +7008,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 1,
         "valueMask": [
           {
@@ -6951,7 +7037,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -6959,7 +7045,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -6967,7 +7053,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -7199,7 +7285,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -7215,7 +7301,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -7432,6 +7518,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -7810,7 +7900,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 2,
         "valueMask": [
           {
@@ -7839,7 +7929,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -7847,7 +7937,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -7855,7 +7945,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -8087,7 +8177,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -8103,7 +8193,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -8320,6 +8410,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -8698,7 +8792,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 9,
         "valueMask": [
           {
@@ -8727,7 +8821,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -8735,7 +8829,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -8743,7 +8837,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -8975,7 +9069,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -8991,7 +9085,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -9208,6 +9302,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -9586,7 +9684,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 10,
         "valueMask": [
           {
@@ -9615,7 +9713,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -9623,7 +9721,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -9631,7 +9729,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -9863,7 +9961,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -9879,7 +9977,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -10096,6 +10194,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -10474,7 +10576,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 0,
         "valueMask": [
           {
@@ -10503,7 +10605,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -10511,7 +10613,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -10519,7 +10621,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -10751,7 +10853,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -10767,7 +10869,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -10984,6 +11086,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -11362,7 +11468,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 71,
         "valueMask": [
           {
@@ -11391,7 +11497,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -11399,7 +11505,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -11407,7 +11513,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -11639,7 +11745,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -11655,7 +11761,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -11872,6 +11978,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -12023,7 +12133,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -12032,6 +12142,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -12323,7 +12437,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -12332,6 +12446,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -12623,7 +12741,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -12632,6 +12750,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -12923,7 +13045,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -12932,6 +13054,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -13223,7 +13349,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -13232,6 +13358,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -13523,7 +13653,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -13532,6 +13662,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -13823,7 +13957,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -13832,6 +13966,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -14231,7 +14369,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -14240,6 +14378,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -14449,7 +14591,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14495,7 +14637,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14541,7 +14683,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14587,7 +14729,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14633,7 +14775,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14679,7 +14821,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14725,7 +14867,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14771,7 +14913,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14817,7 +14959,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -14863,7 +15005,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15114,7 +15256,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -15123,6 +15265,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -15332,7 +15478,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15378,7 +15524,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15424,7 +15570,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15470,7 +15616,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15516,7 +15662,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15562,7 +15708,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15608,7 +15754,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15654,7 +15800,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15700,7 +15846,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15746,7 +15892,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -15989,7 +16135,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -15998,6 +16144,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -16207,7 +16357,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16253,7 +16403,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16299,7 +16449,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16345,7 +16495,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16391,7 +16541,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16437,7 +16587,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16483,7 +16633,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16529,7 +16679,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16575,7 +16725,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16621,7 +16771,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -16872,7 +17022,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -16881,6 +17031,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -17090,7 +17244,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17104,7 +17258,7 @@
       {
         "id": 376,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-1",
+        "name": "Analogue Input-4 Temperature Value-1",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1610,
@@ -17136,7 +17290,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17150,7 +17304,7 @@
       {
         "id": 378,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-2",
+        "name": "Analogue Input-4 Temperature Value-2",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1612,
@@ -17182,7 +17336,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17196,7 +17350,7 @@
       {
         "id": 380,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-3",
+        "name": "Analogue Input-4 Temperature Value-3",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1614,
@@ -17228,7 +17382,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17242,7 +17396,7 @@
       {
         "id": 382,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-4",
+        "name": "Analogue Input-4 Temperature Value-4",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1616,
@@ -17274,7 +17428,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17288,7 +17442,7 @@
       {
         "id": 384,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-5",
+        "name": "Analogue Input-4 Temperature Value-5",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1618,
@@ -17320,7 +17474,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17334,7 +17488,7 @@
       {
         "id": 386,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-6",
+        "name": "Analogue Input-4 Temperature Value-6",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1620,
@@ -17366,7 +17520,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17380,7 +17534,7 @@
       {
         "id": 388,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-7",
+        "name": "Analogue Input-4 Temperature Value-7",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1622,
@@ -17412,7 +17566,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17426,7 +17580,7 @@
       {
         "id": 390,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-8",
+        "name": "Analogue Input-4 Temperature Value-8",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1624,
@@ -17458,7 +17612,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17472,7 +17626,7 @@
       {
         "id": 392,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-9",
+        "name": "Analogue Input-4 Temperature Value-9",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1626,
@@ -17504,7 +17658,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 540,
+        "maxValue": 2800,
         "defaultValue": 0,
         "valueMask": [],
         "dataOperation": {
@@ -17518,7 +17672,7 @@
       {
         "id": 394,
         "version": 1011,
-        "name": "Analogue Input-4 Coolant Temperature Value-10",
+        "name": "Analogue Input-4 Temperature Value-10",
         "group": "Analog Input-4",
         "unit": "°C",
         "modbusAddress": 1628,
@@ -17665,7 +17819,7 @@
       {
         "id": 468,
         "version": 1021,
-        "name": "Targed Speed Control Voltage",
+        "name": "Target Speed Control Voltage",
         "group": "Engine",
         "unit": "V",
         "modbusAddress": 359,
@@ -17980,7 +18134,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -17989,6 +18143,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -18200,7 +18358,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -18209,6 +18367,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -18420,7 +18582,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -18429,6 +18591,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -18640,7 +18806,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -18649,6 +18815,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -18860,7 +19030,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -18869,6 +19039,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -19080,7 +19254,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -19089,6 +19263,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -19300,7 +19478,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -19309,6 +19487,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -19520,7 +19702,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -19529,6 +19711,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -19723,7 +19909,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -19752,7 +19938,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -19760,7 +19946,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -19768,7 +19954,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -20000,7 +20186,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -20016,7 +20202,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -20233,6 +20419,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -20287,7 +20477,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -20316,7 +20506,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -20324,7 +20514,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -20332,7 +20522,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -20564,7 +20754,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -20580,7 +20770,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -20797,6 +20987,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -20851,7 +21045,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -20880,7 +21074,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -20888,7 +21082,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -20896,7 +21090,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -21128,7 +21322,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -21144,7 +21338,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -21361,6 +21555,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -21415,7 +21613,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -21444,7 +21642,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -21452,7 +21650,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -21460,7 +21658,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -21692,7 +21890,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -21708,7 +21906,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -21925,6 +22123,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -21979,7 +22181,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -22008,7 +22210,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -22016,7 +22218,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -22024,7 +22226,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -22256,7 +22458,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -22272,7 +22474,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -22489,6 +22691,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -22543,7 +22749,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -22572,7 +22778,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -22580,7 +22786,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -22588,7 +22794,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -22820,7 +23026,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -22836,7 +23042,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -23053,6 +23259,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -23107,7 +23317,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -23136,7 +23346,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -23144,7 +23354,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -23152,7 +23362,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -23384,7 +23594,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -23400,7 +23610,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -23617,6 +23827,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -23671,7 +23885,7 @@
         "signed": true,
         "view": "",
         "minValue": 0,
-        "maxValue": 128,
+        "maxValue": 129,
         "defaultValue": 8,
         "valueMask": [
           {
@@ -23700,7 +23914,7 @@
           },
           {
             "value": 7,
-            "mask": "Mains Close Output"
+            "mask": "Mains Open Output"
           },
           {
             "value": 8,
@@ -23708,7 +23922,7 @@
           },
           {
             "value": 9,
-            "mask": "Ready to Load Exit"
+            "mask": "Ready to Load"
           },
           {
             "value": 10,
@@ -23716,7 +23930,7 @@
           },
           {
             "value": 11,
-            "mask": "Choke Outlet"
+            "mask": "Choke"
           },
           {
             "value": 12,
@@ -23948,7 +24162,7 @@
           },
           {
             "value": 70,
-            "mask": "Sound Warning Before Working"
+            "mask": "Sound Warning Before Start"
           },
           {
             "value": 71,
@@ -23964,7 +24178,7 @@
           },
           {
             "value": 74,
-            "mask": "APU Broken"
+            "mask": "APU Fault"
           },
           {
             "value": 75,
@@ -24181,6 +24395,10 @@
           {
             "value": 128,
             "mask": "Measurement Selector"
+          },
+          {
+            "value": 129,
+            "mask": "Grid Heater"
           }
         ],
         "dataOperation": {
@@ -24764,7 +24982,7 @@
         "valueMask": [
           {
             "value": 0,
-            "mask": "Closed"
+            "mask": "Disabled"
           },
           {
             "value": 1,
@@ -25477,7 +25695,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -25486,6 +25704,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -25697,7 +25919,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -25706,6 +25928,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -25917,7 +26143,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -25926,6 +26152,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -26137,7 +26367,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -26146,6 +26376,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -26357,7 +26591,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -26366,6 +26600,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -26577,7 +26815,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -26586,6 +26824,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -26797,7 +27039,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -26806,6 +27048,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -27017,7 +27263,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -27026,6 +27272,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -27237,7 +27487,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -27246,6 +27496,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -27457,7 +27711,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -27466,6 +27720,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -27677,7 +27935,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -27686,6 +27944,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -27897,7 +28159,7 @@
           },
           {
             "value": 3,
-            "mask": "Remote Operation/Upload"
+            "mask": "Remote Start and Load"
           },
           {
             "value": 4,
@@ -27906,6 +28168,10 @@
           {
             "value": 8,
             "mask": "AVR Voltage Selection"
+          },
+          {
+            "value": 10,
+            "mask": "Auto Button Simulation"
           },
           {
             "value": 13,
@@ -28206,7 +28472,7 @@
           "operationValue": ""
         },
         "readOnly": false,
-        "comment": "In the cold start sequence the time the preheater output stays on after the engine starts.",
+        "comment": "In the cold start sequence the time the preheater output stays on after the grid heater turns off.",
         "relation": []
       },
       {
@@ -28230,6 +28496,169 @@
         },
         "readOnly": false,
         "comment": "When the GCB of the loaded generator has been closed continuously for this time the load is handed over to the peer by synchronous transfer. The unit is set by Dual Rotation Time Unit. 0 disables rotation.",
+        "relation": []
+      },
+      {
+        "id": 666,
+        "version": 1046,
+        "name": "Dual Rotation Time Unit",
+        "group": "Generator",
+        "unit": "",
+        "modbusAddress": 237,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 1,
+        "defaultValue": 0,
+        "valueMask": [
+          {
+            "value": 0,
+            "mask": "Hour"
+          },
+          {
+            "value": 1,
+            "mask": "Minute"
+          }
+        ],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "Selects the unit of Dual Rotation Time. 0 = Hour. 1 = Minute. With Minute the transfer retry delay is 1 minute.",
+        "relation": []
+      },
+      {
+        "id": 667,
+        "version": 1027,
+        "name": "Generator Priority Selection",
+        "group": "Generator",
+        "unit": "",
+        "modbusAddress": 234,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 1,
+        "maxValue": 2,
+        "defaultValue": 1,
+        "valueMask": [
+          {
+            "value": 1,
+            "mask": "Generator 1 (Priority)"
+          },
+          {
+            "value": 2,
+            "mask": "Generator 2"
+          }
+        ],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "This parameter determines which generator will operate first in systems where multiple generators run in parallel.",
+        "relation": []
+      },
+      {
+        "id": 668,
+        "version": 1027,
+        "name": "Generator Equal Aging Mode Selection",
+        "group": "Generator",
+        "unit": "",
+        "modbusAddress": 235,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 1,
+        "defaultValue": 0,
+        "valueMask": [
+          {
+            "value": 0,
+            "mask": "Priority Mode"
+          },
+          {
+            "value": 1,
+            "mask": "Equal Aging Mode"
+          }
+        ],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "This parameter selects whether the generators operating in parallel will use equal aging (runtime balancing) mode. If the parameter is set to 0 priority mode, generator operates according to the assigned priority. If the parameter is set to 1 equal aging mode, the generator with the lowest operating hours is prioritized.",
+        "relation": []
+      },
+      {
+        "id": 669,
+        "version": 1046,
+        "name": "Startup Mode",
+        "group": "Engine",
+        "unit": "",
+        "modbusAddress": 373,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 4,
+        "defaultValue": 0,
+        "valueMask": [
+          {
+            "value": 0,
+            "mask": "Stop Mode"
+          },
+          {
+            "value": 1,
+            "mask": "Auto Mode"
+          },
+          {
+            "value": 2,
+            "mask": "Test Mode"
+          },
+          {
+            "value": 3,
+            "mask": "Manual Mode"
+          },
+          {
+            "value": 4,
+            "mask": "Last Mode"
+          }
+        ],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "Selects the mode the device starts in after power-up. When Last Mode is selected the device starts in the mode it was in before the power was cut.",
+        "relation": []
+      },
+      {
+        "id": 670,
+        "version": 1046,
+        "name": "Grid Heater Time",
+        "group": "Engine Timer",
+        "unit": "sec",
+        "modbusAddress": 643,
+        "dataLength": 1,
+        "coef": 0,
+        "signed": true,
+        "view": "",
+        "minValue": 0,
+        "maxValue": 1800,
+        "defaultValue": 0,
+        "valueMask": [],
+        "dataOperation": {
+          "operation": "",
+          "operationValue": ""
+        },
+        "readOnly": false,
+        "comment": "In the cold start sequence the time the grid heater output stays on after the engine starts.",
         "relation": []
       },
       {

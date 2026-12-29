@@ -199,7 +199,7 @@
   },
   {
     "name": "AMF-L",
-    "fileVersion": 9,
+    "fileVersion": 10,
     "type": "device",
     "deviceType": "Generator",
     "bMAddress": 19
