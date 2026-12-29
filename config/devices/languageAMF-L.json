@@ -10030,5 +10030,21 @@
     "fontSize": "20",
     "text_1": "sn",
     "text_2": "s"
+  },
+  {
+    "id": 1255,
+    "pixel": 230,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Kart Revizyonu",
+    "text_2": "Board Revision"
+  },
+  {
+    "id": 1256,
+    "pixel": 230,
+    "font": "Arial Rounded MT Bold",
+    "fontSize": "20",
+    "text_1": "Barkod Formatı",
+    "text_2": "Barcode Format"
   }
 ]
